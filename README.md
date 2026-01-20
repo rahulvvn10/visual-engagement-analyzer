@@ -77,6 +77,7 @@ To address this, predictions are aggregated over time windows, producing stable 
 
 ---
 
+
 ##  Frontend Overview
 Action Page
 
@@ -112,6 +113,8 @@ ML / CV: TensorFlow, Keras, OpenCV
 Data Handling: Python, NumPy
 
 Visualization: Custom animated graphs (no heavy chart libraries)
+
+---
 
 ##  How to Run the Project
 1️⃣ Backend
@@ -151,6 +154,8 @@ Webcam-based analysis runs locally
 YouTube playback completion is user-confirmed
 
 Not intended for real-time cloud deployment (future scope)
+
+---
 
 ## Design Decisions & Justification
 
