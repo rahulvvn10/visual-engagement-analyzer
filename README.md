@@ -36,23 +36,7 @@ This project proposes an **implicit engagement analysis system** that:
 
 ## System Architecture
 
-User
-│
-│ (YouTube Video)
-▼
-Frontend (React + Vite)
-│
-│ Start Analysis
-▼
-Notebook Execution (CNN + OpenCV)
-│
-│ Session Logs
-▼
-Temporal Aggregation
-│
-│ insights.json
-▼
-Analyze Dashboard (React)
+User-> (YouTube Video)->Frontend (React + Vite)-> Start Analysis->Notebook Execution (CNN + OpenCV)-> Session Logs->Temporal Aggregation->insights.json->Analyze Dashboard (React)
 
 
 ---
