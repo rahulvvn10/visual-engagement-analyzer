@@ -1,0 +1,14 @@
+{
+  "total_duration": 109,
+  "dominant_state": "engaged",
+  "percentages": {
+    "engaged": 86.23853211009175,
+    "neutral": 4.587155963302752,
+    "negative_engagement": 9.174311926605505
+  },
+  "insights": [
+    "User engagement was analyzed over the session.",
+    "Dominant engagement state was engaged.",
+    "Temporal aggregation reduced noise and improved reliability."
+  ]
+}
